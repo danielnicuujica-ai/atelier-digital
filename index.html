@@ -542,7 +542,7 @@
         <input type="search" id="searchInput" class="search-input" placeholder="Caută rapid (ex: întâlniri, țepe, grădină, documente)..." />
       </div>
       <div class="filter-pills" id="filterPills">
-        <button class="pill active" data-cat="all" type="button">Toate (5)</button>
+        <button class="pill active" data-cat="all" type="button">Toate (7)</button>
         <button class="pill" data-cat="comunitate" type="button">❤️ Comunitate & AI</button>
         <button class="pill" data-cat="siguranta" type="button">🛡️ Siguranță</button>
         <button class="pill" data-cat="ghiduri" type="button">📚 Ghiduri & Blog</button>
@@ -648,7 +648,19 @@
           <button type="button" class="btn-copy" onclick="copyOne('https://ce-gatim-azi.vercel.app', this)" title="Copiază link">🔗</button>
         </div>
       </article>
-      
+            <article class="card" data-cat="comunitate">
+        <div class="card-top">
+          <div class="card-icon" style="background: #dbeafe; color: #1d4ed8;">🏡</div>
+          <span class="badge" style="background: #dbeafe; color: #1d4ed8;">Comunitate • Socializare</span>
+        </div>
+        <h2>La Noi Acasă</h2>
+        <p>Platformă de socializare pentru românii din țară și diasporă: flux de postări cu poze, etichete de ajutor, prieteni și mesaje private (cont comun cu De-ai Noștri).</p>
+        <div class="card-actions">
+          <a href="https://la-noi-acasa.vercel.app" target="_blank" rel="noopener" class="btn-primary">Intră în Comunitate</a>
+          <button type="button" class="btn-copy" onclick="copyOne('https://la-noi-acasa.vercel.app', this)" title="Copiază link">🔗</button>
+        </div>
+      </article>
+
 
     </main>
 
@@ -690,7 +702,7 @@
     function updateClock() {
       const now = new Date();
       const timeStr = now.toLocaleTimeString("ro-RO", { hour: "2-digit", minute: "2-digit" });
-      document.getElementById("liveClock").textContent = "Toate cele 5 proiecte active • " + timeStr;
+      document.getElementById("liveClock").textContent = "Toate cele 7 proiecte active • " + timeStr;
     }
     updateClock();
     setInterval(updateClock, 30000);
